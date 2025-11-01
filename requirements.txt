@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+nltk
+vaderSentiment
+transformers
+sentencepiece
+wordcloud
+jupyterlab
+scipy
